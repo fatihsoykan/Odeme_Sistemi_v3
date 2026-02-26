@@ -3,20 +3,28 @@
   "WorkspaceRootPath": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\nakitodeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\nakitodeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\odemefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\odemefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\odemeturu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\odemeturu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\odeme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,39 +42,65 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
+              "Title": "OdemeFactory.cs",
+              "DocumentMoniker": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\OdemeFactory.cs",
+              "RelativeDocumentMoniker": "Odeme_Simulatoru_v1\\OdemeFactory.cs",
+              "ToolTip": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\OdemeFactory.cs",
+              "RelativeToolTip": "Odeme_Simulatoru_v1\\OdemeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:05:49.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NakitOdeme.cs",
+              "DocumentMoniker": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\NakitOdeme.cs",
+              "RelativeDocumentMoniker": "Odeme_Simulatoru_v1\\NakitOdeme.cs",
+              "ToolTip": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\NakitOdeme.cs",
+              "RelativeToolTip": "Odeme_Simulatoru_v1\\NakitOdeme.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:02:30.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Odeme.cs",
               "DocumentMoniker": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\Odeme.cs",
               "RelativeDocumentMoniker": "Odeme_Simulatoru_v1\\Odeme.cs",
               "ToolTip": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\Odeme.cs",
               "RelativeToolTip": "Odeme_Simulatoru_v1\\Odeme.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-26T22:49:39.642Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "OdemeTuru.cs",
               "DocumentMoniker": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\OdemeTuru.cs",
               "RelativeDocumentMoniker": "Odeme_Simulatoru_v1\\OdemeTuru.cs",
               "ToolTip": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\OdemeTuru.cs",
               "RelativeToolTip": "Odeme_Simulatoru_v1\\OdemeTuru.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-26T22:35:28.441Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\Form1.cs",
               "RelativeDocumentMoniker": "Odeme_Simulatoru_v1\\Form1.cs",
               "ToolTip": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\Form1.cs",
               "RelativeToolTip": "Odeme_Simulatoru_v1\\Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAD4vzAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-26T22:31:58.799Z",
               "EditorCaption": ""

@@ -15,7 +15,7 @@ namespace Ödeme_Simülatörü__abstract_class_ve_enum_
                 case OdemeTuru.Nakit:
                     return new NakitOdeme();
 
-                // KrediKarti ve HavaleEFT'ti siz ekleyiniz
+                // KrediKarti ve HavaleEFT'ti siz ekleyiniz:
                 // case OdemeTuru.KrediKarti: return new KrediKartiOdeme();
                 // case OdemeTuru.HavaleEFT: return new HavaleEftOdeme();
 
