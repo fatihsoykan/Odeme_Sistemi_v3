@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Drive\u0027\u0131m\\OKUL\\DERSLER\\Programlama (10. SINIF)\\DERS NOTLARI\\repos\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CFBC26-28E4-266E-0D35-5811D648AAD1}|\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum).csproj|g:\\drive\u0027\u0131m\\okul\\dersler\\programlama (10. sinif)\\ders notlari\\repos\\\u00F6deme sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\\u00F6deme sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CFBC26-28E4-266E-0D35-5811D648AAD1}|\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum).csproj|solutionrelative:\u00F6deme sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CFBC26-28E4-266E-0D35-5811D648AAD1}|\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum).csproj|G:\\Drive\u0027\u0131m\\OKUL\\DERSLER\\Programlama (10. SINIF)\\DERS NOTLARI\\repos\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\\u00F6deme sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F4CFBC26-28E4-266E-0D35-5811D648AAD1}|\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum).csproj|solutionrelative:\u00F6deme sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "G:\\Drive\u0027\u0131m\\OKUL\\DERSLER\\Programlama (10. SINIF)\\DERS NOTLARI\\repos\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\Form1.cs",
+              "RelativeDocumentMoniker": "\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\Form1.cs",
+              "ToolTip": "G:\\Drive\u0027\u0131m\\OKUL\\DERSLER\\Programlama (10. SINIF)\\DERS NOTLARI\\repos\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\Form1.cs",
+              "RelativeToolTip": "\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\Form1.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAWwEAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:54:07.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "G:\\Drive\u0027\u0131m\\OKUL\\DERSLER\\Programlama (10. SINIF)\\DERS NOTLARI\\repos\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\Form1.cs",
+              "RelativeDocumentMoniker": "\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\Form1.cs",
+              "ToolTip": "C:\\Users\\Developer\\Desktop\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\\u00D6deme Sim\u00FClat\u00F6r\u00FC (abstract class ve enum)\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:27:12.663Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
