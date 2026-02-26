@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|d:\\windows my files\\desktop\\odeme_simulatoru_v1\\odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD35FC02-C0D4-BCB6-B171-CA6278B1FBA5}|Odeme_Simulatoru_v1\\Odeme_Simulatoru.csproj|solutionrelative:odeme_simulatoru_v1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\Form1.cs",
+              "RelativeDocumentMoniker": "Odeme_Simulatoru_v1\\Form1.cs",
+              "ToolTip": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\Form1.cs",
+              "RelativeToolTip": "Odeme_Simulatoru_v1\\Form1.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAywCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T22:10:22.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\Form1.cs",
+              "RelativeDocumentMoniker": "Odeme_Simulatoru_v1\\Form1.cs",
+              "ToolTip": "D:\\windows my files\\Desktop\\Odeme_Simulatoru_v1\\Odeme_Simulatoru_v1\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Odeme_Simulatoru_v1\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T22:09:30.256Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

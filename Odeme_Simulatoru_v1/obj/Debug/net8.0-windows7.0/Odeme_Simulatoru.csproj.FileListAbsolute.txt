@@ -1,0 +1,16 @@
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.exe
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.deps.json
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.runtimeconfig.json
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.dll
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.Form1.resources
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.csproj.GenerateResource.cache
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.GeneratedMSBuildEditorConfig.editorconfig
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.AssemblyInfoInputs.cache
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.AssemblyInfo.cs
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.csproj.CoreCompileInputs.cache
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.dll
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\refint\Odeme_Simulatoru.dll
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.genruntimeconfig.cache
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\ref\Odeme_Simulatoru.dll
