@@ -4,12 +4,12 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Ödeme_Simülatörü__abstract_class_ve_enum_
+namespace Odeme_Simulatoru
 {
     public enum OdemeTuru
     {
-        Nakit,
-        KrediKarti
-            
+        KrediKarti,
+        // Nakit ve Havaleyi siz ekleyiniz. Not, havale ödemelerinde %5 kesinti uygulanacak, bunu da KrediKarti sınıfında yaptığımız gibi Havaleyi temsil eden sınıfta yapabilirsiniz.
+        // Nakit ödemelerde herhangi bir kesinti olmayacak, o yüzden Nakit sınıfında tutar üzerinde herhangi bir işlem yapmanıza gerek yok, sadece ödemenin alındığına dair mesajı döndürmeniz yeterli olacaktır.
     }
 }
