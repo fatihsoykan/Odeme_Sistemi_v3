@@ -1,3 +1,52 @@
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.exe
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.deps.json
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.runtimeconfig.json
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.dll
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.Form1.resources
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.csproj.GenerateResource.cache
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.GeneratedMSBuildEditorConfig.editorconfig
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.AssemblyInfoInputs.cache
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.AssemblyInfo.cs
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.csproj.CoreCompileInputs.cache
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.dll
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\refint\Odeme_Simulatoru.dll
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.genruntimeconfig.cache
+D:\windows my files\Desktop\Ödeme Simülatörü (abstract class ve enum)\Ödeme Simülatörü (abstract class ve enum)\obj\Debug\net8.0-windows7.0\ref\Odeme_Simulatoru.dll
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.exe
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.deps.json
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.runtimeconfig.json
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.dll
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.Form1.resources
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.csproj.GenerateResource.cache
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.GeneratedMSBuildEditorConfig.editorconfig
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.AssemblyInfoInputs.cache
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.AssemblyInfo.cs
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.csproj.CoreCompileInputs.cache
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.dll
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\refint\Odeme_Simulatoru.dll
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.genruntimeconfig.cache
+D:\windows my files\Desktop\Odeme_Simulatoru_v1\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\ref\Odeme_Simulatoru.dll
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.exe
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.deps.json
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.runtimeconfig.json
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.dll
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.Form1.resources
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.csproj.GenerateResource.cache
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.AssemblyInfoInputs.cache
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.AssemblyInfo.cs
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.csproj.CoreCompileInputs.cache
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.sourcelink.json
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.dll
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\refint\Odeme_Simulatoru.dll
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.pdb
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\Odeme_Simulatoru.genruntimeconfig.cache
+D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru_v1\obj\Debug\net8.0-windows7.0\ref\Odeme_Simulatoru.dll
 D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.exe
 D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.deps.json
 D:\MyWinFiles\Desktop\Odeme_Simulatoru\Odeme_Simulatoru\bin\Debug\net8.0-windows7.0\Odeme_Simulatoru.runtimeconfig.json
